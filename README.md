@@ -159,11 +159,3 @@ MIT License. See [LICENSE](LICENSE).
 
 ---
 
-<p align="center">
-  <b>Built by <a href="https://github.com/ombharatiya">Om Bharatiya</a></b><br/>
-  <a href="https://github.com/ombharatiya"><img src="https://img.shields.io/badge/GitHub-Follow-181717?logo=github" alt="GitHub"></a>
-  <a href="https://x.com/ombharatiya"><img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=twitter" alt="Twitter"></a>
-  <a href="https://linkedin.com/in/ombharatiya"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin" alt="LinkedIn"></a>
-</p>
-
-<p align="center"><i>Last updated: March 2026</i></p>
